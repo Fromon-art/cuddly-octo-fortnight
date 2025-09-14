@@ -1,0 +1,28 @@
+a {
+    text-decoration: none;
+    color: white;
+}
+
+header {
+    background-color: #141024;
+    color: white;
+}
+
+.conmain {
+    width: 1920px;
+    height: 720px;
+}
+
+.con1 {
+    width: 1920px;
+    height: 540px;
+}
+
+.big {
+    font-size: 50px;
+}
+
+.bigger {
+    font-size: 70px;
+    color: red;
+}
